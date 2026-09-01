@@ -1,1 +1,8 @@
-[Setup](https://github.com/Reddy-dev/Unreal-Flecs/wiki/Setup)
+# Unreal-Flecs Wiki
+
+This page is the documentation index for the Unreal-Flecs plugin.
+
+## Start here
+
+*   [Setup guide](Setup)
+*   [Plugin README](../README.md)
